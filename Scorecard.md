@@ -9,7 +9,7 @@ Current status of implementation
 
 ### Compound verbs
 
--  [[/images/yes.png|Implemented]] conjugated verb forms 
+-   [[/images/no.png|Not yet implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
 -  [[/images/no.png|Not yet implemented]] participles
 -  [[/images/no.png|Not yet implemented]] verbal adjectives 
