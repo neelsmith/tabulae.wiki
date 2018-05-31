@@ -1,5 +1,5 @@
 Overview of current status:
 
 
--  conjugated verb forms [[/images/yes.png|Implemented]]
--  nouns [[/images/no.png|Not yet implemented]]
+-  [[/images/yes.png|Implemented]] conjugated verb forms 
+-  [[/images/no.png|Not yet implemented]]  nouns 
