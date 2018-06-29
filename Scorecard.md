@@ -1,13 +1,19 @@
 Current status of implementation
 
-### Verbs:  simplex forms
+
+### Indeclinable forms
+
+-  [[/images/yes.png|Implemented]] All
+
+
+### Regular verbs:  simplex forms
 
 -  [[/images/yes.png|Implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
 -  [[/images/no.png|Not yet implemented]] participles
 -  [[/images/no.png|Not yet implemented]] verbal adjectives 
 
-### Compound verbs
+### Regular verbs:  simplex forms
 
 -   [[/images/no.png|Not yet implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
@@ -16,14 +22,13 @@ Current status of implementation
 
 ### Other regular parts of speech
 
--  [[/images/yes.png|Implemented]] indeclinable forms 
--  [[/images/no.png|Not yet implemented]] nouns 
+-  [[/images/yes.png|Implemented]] nouns 
 -  [[/images/no.png|Not yet implemented]] adjectives 
 -  [[/images/no.png|Not yet implemented]] adverbs
 
 ### Irregular forms
 
--  [[/images/no.png|Not yet implemented]] nouns 
+-  [[/images/yes.png|Implemented]] nouns 
 -  [[/images/no.png|Not yet implemented]] adjectives 
--  [[/images/no.png|Not yet implemented]] verbs 
--  [[/images/no.png|Not yet implemented]] adverbs 
+-  [[/images/yes.png|Implemented]] verbs 
+-  [[/images/yes.png|Implemented]] adverbs 
