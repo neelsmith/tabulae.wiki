@@ -13,7 +13,7 @@ Current status of implementation
 -  [[/images/no.png|Not yet implemented]] participles
 -  [[/images/no.png|Not yet implemented]] verbal adjectives 
 
-### Compound verbs:  simplex forms
+### Regular verbs:  compound forms
 
 -  [[/images/no.png|Not yet implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
