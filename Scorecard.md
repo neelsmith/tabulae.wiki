@@ -15,7 +15,7 @@ Current status of implementation
 
 ### Regular verbs:  simplex forms
 
--   [[/images/no.png|Not yet implemented]] conjugated verb forms 
+-  [[/images/no.png|Not yet implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
 -  [[/images/no.png|Not yet implemented]] participles
 -  [[/images/no.png|Not yet implemented]] verbal adjectives 
@@ -29,6 +29,7 @@ Current status of implementation
 ### Irregular forms
 
 -  [[/images/yes.png|Implemented]] nouns 
+-  [[/images/yes.png|Implemented]] pronouns 
 -  [[/images/no.png|Not yet implemented]] adjectives 
 -  [[/images/yes.png|Implemented]] verbs 
 -  [[/images/yes.png|Implemented]] adverbs 
