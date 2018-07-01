@@ -27,7 +27,7 @@ Current status of implementation
 
 -  [[/images/yes.png|Implemented]] nouns 
 -  [[/images/yes.png|Implemented]] pronouns 
--  [[/images/no.png|Not yet implemented]] adjectives 
+-  [[/images/yes.png|Implemented]] adjectives 
 -  [[/images/yes.png|Implemented]] verbs 
 -  [[/images/yes.png|Implemented]] adverbs 
 
