@@ -1,4 +1,4 @@
-Current status of implementation
+Current status of completely parseable forms.
 
 
 ### Indeclinable forms
