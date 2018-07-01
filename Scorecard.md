@@ -13,12 +13,7 @@ Current status of implementation
 -  [[/images/no.png|Not yet implemented]] participles
 -  [[/images/no.png|Not yet implemented]] verbal adjectives 
 
-### Regular verbs:  compound forms
 
--  [[/images/no.png|Not yet implemented]] conjugated verb forms 
--  [[/images/no.png|Not yet implemented]] infinitive verb forms
--  [[/images/no.png|Not yet implemented]] participles
--  [[/images/no.png|Not yet implemented]] verbal adjectives 
 
 ### Other regular parts of speech
 
@@ -33,3 +28,10 @@ Current status of implementation
 -  [[/images/no.png|Not yet implemented]] adjectives 
 -  [[/images/yes.png|Implemented]] verbs 
 -  [[/images/yes.png|Implemented]] adverbs 
+
+### Regular verbs:  compound forms
+
+-  [[/images/no.png|Not yet implemented]] conjugated verb forms 
+-  [[/images/no.png|Not yet implemented]] infinitive verb forms
+-  [[/images/no.png|Not yet implemented]] participles
+-  [[/images/no.png|Not yet implemented]] verbal adjectives 
