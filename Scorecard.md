@@ -11,7 +11,9 @@ Current status of implementation
 -  [[/images/yes.png|Implemented]] conjugated verb forms 
 -  [[/images/no.png|Not yet implemented]] infinitive verb forms
 -  [[/images/no.png|Not yet implemented]] participles
--  [[/images/no.png|Not yet implemented]] verbal adjectives 
+-  [[/images/no.png|Not yet implemented]] gerundives 
+-  [[/images/no.png|Not yet implemented]] gerunds
+-  [[/images/no.png|Not yet implemented]] supines
 
 
 
