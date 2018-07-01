@@ -9,8 +9,8 @@ Current status of completely parseable forms.
 ### Regular verbs:  simplex forms
 
 -  [[/images/yes.png|Implemented]] conjugated verb forms 
--  [[/images/no.png|Not yet implemented]] infinitive verb forms
--  [[/images/no.png|Not yet implemented]] participles
+-  [[/images/yes.png|Implemented]]  infinitive verb forms
+-  [[/images/yes.png|Implemented]]  participles
 -  [[/images/no.png|Not yet implemented]] gerundives 
 -  [[/images/no.png|Not yet implemented]] gerunds
 -  [[/images/no.png|Not yet implemented]] supines
