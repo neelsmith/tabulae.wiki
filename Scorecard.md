@@ -20,8 +20,8 @@ Current status of implementation
 ### Other regular parts of speech
 
 -  [[/images/yes.png|Implemented]] nouns 
--  [[/images/no.png|Not yet implemented]] adjectives 
--  [[/images/no.png|Not yet implemented]] adverbs
+-  [[/images/yes.png|Implemented]] adjectives 
+-  [[/images/yes.png|Implemented]] adverbs
 
 ### Irregular forms
 
