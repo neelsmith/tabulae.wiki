@@ -28,7 +28,7 @@ Current status of completely parseable forms.
 -  [[/images/yes.png|Implemented]] nouns 
 -  [[/images/yes.png|Implemented]] pronouns 
 -  [[/images/yes.png|Implemented]] adjectives 
--  [[/images/yes.png|Implemented]] verbs 
+-  [[/images/yes.png|Implemented]] conjugated verb forms 
 -  [[/images/yes.png|Implemented]] adverbs 
 
 ### Regular verbs:  compound forms
