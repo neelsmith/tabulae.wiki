@@ -11,9 +11,9 @@ Current status of completely parseable forms.
 -  [[/images/yes.png|Implemented]] conjugated verb forms 
 -  [[/images/yes.png|Implemented]]  infinitive verb forms
 -  [[/images/yes.png|Implemented]]  participles
--  [[/images/no.png|Not yet implemented]] gerundives 
--  [[/images/no.png|Not yet implemented]] gerunds
--  [[/images/no.png|Not yet implemented]] supines
+-  [[/images/yes.png|Implemented]]  gerundives 
+-  [[/images/yes.png|Implemented]]  gerunds
+-  [[/images/yes.png|Implemented]]  supines
 
 
 
